@@ -1,0 +1,16 @@
+{
+  "name": "复旦绩点助手",
+  "short_name": "GPA Helper",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0A1D36",
+  "theme_color": "#14385F",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
