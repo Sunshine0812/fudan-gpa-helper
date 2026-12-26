@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>复旦绩点助手 · 网页伴侣</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header class="pop-head">
+ <img src="icons/icon96.png" alt="Logo">
+ <div>
+  <h1>复旦绩点助手</h1>
+  <small>Web Companion V4.0.0 · @Z_Z</small>
+ </div>
+</header>
+
+<section class="pop-card">
+ <button id="openApp" class="btn-primary">一键打开网页版 →</button>
+ <button id="captureUpload" class="btn-accent">一键采集并上传当前页</button>
+ <p id="status" class="pop-status">正在检测当前标签页…</p>
+</section>
+
+<section class="pop-card">
+ <div class="pop-title">一键跳转复旦官方入口</div>
+ <div class="pop-grid">
+  <button data-jump="ehall">教学门户</button>
+  <button data-jump="course">个人课表</button>
+  <button data-jump="exam">考试信息</button>
+  <button data-jump="program">培养方案</button>
+  <button data-jump="grade">成绩单</button>
+  <button data-jump="elearning">eLearning</button>
+ </div>
+</section>
+
+<details class="pop-settings">
+ <summary>网页版地址设置（可选）</summary>
+ <p class="pop-hint">留空默认打开扩展内置的完整网页版（离线零部署）；也可填写自定义托管网址。</p>
+ <div class="pop-url-row">
+  <input id="customUrl" type="url" placeholder="https://...">
+  <button id="saveUrl">保存</button>
+ </div>
+</details>
+
+<footer class="pop-foot">全程本地解析 · 仅访问 *.fudan.edu.cn · 零数据上传</footer>
+<script src="popup.js"></script>
+</body>
+</html>

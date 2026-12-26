@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "复旦绩点助手 · 网页伴侣",
+  "short_name": "GPA Helper",
+  "version": "4.0.0",
+  "description": "复旦绩点助手配套浏览器扩展：一键打开网页版、一键跳转复旦教务与 eLearning、一键本地采集并上传课表/成绩/考试/培养方案/作业。全本地运行，零数据上传。Developer @Z_Z",
+  "icons": {
+    "48": "icons/icon48.png",
+    "96": "icons/icon96.png",
+    "128": "icons/icon192.png"
+  },
+  "action": {
+    "default_title": "复旦绩点助手 V4.0.0",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icons/icon48.png",
+      "96": "icons/icon96.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://fdjwgl.fudan.edu.cn/*",
+    "https://ehall.fudan.edu.cn/*",
+    "https://elearning.fudan.edu.cn/*"
+  ]
+}
